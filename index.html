@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mahi | web Developer</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<style>
+.social-icons a img,
+.social-icons a svg{
+width:22px;
+height:22px;
+margin:0 8px;
+}
+/* a svg{
+vertical-align: middle;
+margin-top: -3px; */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#020617;
+color:white;
+overflow-x:hidden;
+}
+
+/* PARTICLES */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+backdrop-filter:blur(10px);
+background:rgba(0,0,0,0.4);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+}
+
+.logo{
+font-size:26px;
+font-weight:bold;
+color:#38bdf8;
+letter-spacing:2px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.typing{
+font-size:24px;
+margin-top:10px;
+color:#94a3b8;
+}
+
+.btn{
+margin-top:30px;
+padding:14px 32px;
+background:linear-gradient(45deg,#38bdf8,#22c55e);
+border-radius:30px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* SECTIONS */
+
+section{
+padding:110px 10%;
+text-align:center;
+}
+
+h2{
+font-size:38px;
+margin-bottom:40px;
+color:#38bdf8;
+}
+
+/* ABOUT */
+
+.about p{
+max-width:750px;
+margin:auto;
+line-height:1.7;
+color:#cbd5f5;
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.skill{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+backdrop-filter:blur(8px);
+transition:0.4s;
+}
+
+.skill:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+/* PROJECTS */
+
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.project{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+transition:0.4s;
+cursor:pointer;
+}
+
+.project:hover{
+transform:translateY(-12px) rotateX(5deg);
+box-shadow:0 15px 40px rgba(0,0,0,0.6);
+}
+
+/* CONTACT */
+
+.contact-form{
+max-width:600px;
+margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:8px;
+background:#1e293b;
+color:white;
+}
+
+.contact-form button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:8px;
+background:#38bdf8;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* SOCIAL */
+
+.social{
+margin-top:30px;
+}
+
+.social a{
+font-size:24px;
+margin:0 12px;
+color:white;
+transition:0.3s;
+}
+
+.social a:hover{
+color:#38bdf8;
+transform:scale(1.2);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#020617;
+color:#94a3b8;
+margin-top:50px;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+<nav>
+
+<div class="logo">MAHENDRA</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<h1>Hello this is  <span>Mahendra</span></h1>
+
+<div class="typing">
+<span id="typing"></span>
+</div>
+
+<a href="#projects" class="btn">View My Work</a>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am a web developer with a strong interest in IoT systems and digital hardware design using Verilog.
+ I enjoy building technology-driven solutions that integrate software, embedded systems, and connected devices to solve real-world problems. 
+ My focus is on creating efficient web interfaces and intelligent hardware-based projects.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill">
+<h3>Programming</h3>
+<p>C • Python • JavaScript</p>
+</div>
+
+<div class="skill">
+<h3>IoT</h3>
+<p>ESP32 • Arduino • Sensors</p>
+</div>
+
+<div class="skill">
+<h3>Web</h3>
+<p>HTML • CSS • Firebase</p>
+</div>
+
+<div class="skill">
+<h3>Tools</h3>
+<p>Git • VS Code • Arduino IDE</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects-grid">
+
+<div class="project">
+<h3>Smart Helmet</h3>
+<p>Helmet with alcohol detection and accident alert system.</p>
+</div>
+
+<div class="project">
+<h3>Accident Detection</h3>
+<p>ESP32 + MPU6050 crash detection with SMS alerts.</p>
+</div>
+
+<div class="project">
+<h3>Sensor Dashboard</h3>
+<p>Realtime Firebase dashboard displaying IoT data.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+<div class="social">
+
+<a href="https://github.com/mahendra4537"><i class="fab fa-github"></i></a>
+<a href="https://www.linkedin.com/in/mahendra-veera-a3a279322?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin"></i></a>
+<a href="https://www.instagram.com/mr_mahi__37/#"><i class="fab fa-instagram"></i></a>
+<a href="https://x.com/mahi_veera_37"><i class="fab fa-twitter"></i></a>
+<a href="https://leetcode.com/u/mahiv/" target="_blank">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 50 50">
+  <path fill="#FFA116"
+  d="M20.6 37.4L11.3 28l9.3-9.4 3.5 3.5-5.8 5.9 5.8 5.9z"/>
+  <path fill="#ffffff"
+  d="M27.5 12l3.6-3.6L46.7 24l-15.6 15.6-3.6-3.6L39.5 24z"/>
+</svg>
+</a>
+<a href="https://www.codechef.com/users/quaint_song_09" target="_blank">
+<svg width="22" height="22" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path fill="#5B4638" d="M128 0C57.3 0 0 57.3 0 128s57.3 128 128 128 128-57.3 128-128S198.7 0 128 0zm0 28c55.2 0 100 44.8 100 100s-44.8 100-100 100S28 183.2 28 128 72.8 28 128 28z"/>
+<path fill="#5B4638" d="M128 64c-35.3 0-64 28.7-64 64s28.7 64 64 64 64-28.7 64-64-28.7-64-64-64zm0 28c19.9 0 36 16.1 36 36s-16.1 36-36 36-36-16.1-36-36 16.1-36 36-36z"/>
+</svg>
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Mahi | IoT Developer</p>
+
+</footer>
+
+<script>
+
+/* TYPING EFFECT */
+
+var typed = new Typed("#typing", {
+strings:[
+"Web and IOT Developer",
+"Embedded Systems Builder",
+"Web Dashboard Creator"
+],
+typeSpeed:60,
+backSpeed:40,
+loop:true
+});
+
+
+/* PARTICLES BACKGROUND */
+
+particlesJS("particles-js",{
+"particles":{
+"number":{"value":80},
+"size":{"value":3},
+"move":{"speed":2},
+"line_linked":{"enable":true}
+}
+});
+
+</script>
+
+</body>
+</html>
